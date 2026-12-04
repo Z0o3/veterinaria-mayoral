@@ -15,6 +15,11 @@ export const metadata: Metadata = {
   applicationName: site.name,
   creator: site.name,
   publisher: site.name,
+
+  verification: {
+    google: "pAywpyQcGqVXNUao7eYu1Nv0rS02axGwpk00z5x0dHo",
+  },
+
   alternates: { canonical: "/" },
   robots: {
     index: true,
