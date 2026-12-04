@@ -22,7 +22,7 @@ export function Grooming() {
             Estética canina profesional en {site.city}
           </h2>
           <p className="mt-4 text-sand">
-            Tu perro sale con el baño y el corte hechos por un estilista profesional, en la misma clínica donde
+            Tu perro sale con el baño y el corte hechos por estilistas profesionales, en la misma clínica donde
             lo atienden sus médicos.
           </p>
           <ul className="mt-6 space-y-3">

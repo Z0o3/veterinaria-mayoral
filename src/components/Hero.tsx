@@ -8,7 +8,7 @@ export function Hero() {
     { title: `Desde ${site.foundingYear}`, text: "atendiendo mascotas" },
     { title: site.businessHours.label, text: `${site.businessHours.display} · Domingos hasta las 2 p. m.` },
     { title: "A domicilio", text: "sin costo extra" },
-    { title: "Estética", text: "con estilista profesional" },
+    { title: "Estética", text: "con estilistas profesionales" },
   ];
   return (
     <section id="inicio" className="scroll-mt-20 bg-cream">
@@ -18,7 +18,7 @@ export function Hero() {
             Veterinaria en {site.city} con estética canina profesional y servicio a domicilio
           </h1>
           <p className="mt-5 max-w-xl text-lg">
-            Baño y corte con estilista profesional, más consultas, rayos X digitales, laboratorio y profilaxis dental, con precios para todos los bolsillos.
+            Baño y corte con estilistas profesionales, más consultas, rayos X digitales, laboratorio y profilaxis dental, con precios para todos los bolsillos.
             Ubicados en {site.address.neighborhood}, {site.city}.
           </p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">

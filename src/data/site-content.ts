@@ -58,7 +58,7 @@ const featuredServices: FeaturedService[] = [
   {
     id: "estetica",
     title: "Estética canina",
-    description: "Baño y corte realizados por un estilista profesional.",
+    description: "Baño y corte realizados por estilistas profesionales.",
     whatsappMessage: "Hola, me gustaría información y precios de estética canina.",
   },
   {
@@ -119,7 +119,7 @@ export const site = {
   name: "Veterinaria Mayoral",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://veterinaria-mayoral.vercel.app",
   description:
-    "Clínica veterinaria para todos los bolsillos, con estética canina a cargo de un estilista profesional, rayos X digitales, laboratorio y servicio a domicilio.",
+    "Clínica veterinaria para todos los bolsillos, con estética canina realizada por estilistas profesionales, rayos X digitales, laboratorio y servicio a domicilio.",
   foundingDate: "2012-10-11",
   foundingYear: 2012,
   city: address.city,
@@ -156,7 +156,7 @@ export const site = {
   ],
   benefits: [
     "Precios accesibles, para todos los bolsillos",
-    "Estética canina con estilista profesional",
+    "Estética canina con estilistas profesionales",
     "Servicio a domicilio sin costo extra",
     "Rayos X digitales y laboratorio en la clínica",
     "Estacionamiento amplio",
@@ -216,7 +216,7 @@ export const site = {
     grooming: {
       image: { src: "/images/estetica.jpg", alt: "Perro yorkie con corte de estética terminado", width: 720, height: 900 },
       points: [
-        "Baño y corte a cargo de un estilista profesional",
+        "Baño y corte realizados por estilistas profesionales",
         "Atendido por nuestro groomer, Iván García",
         "Servicio a domicilio: recogemos y entregamos a tu perro sin costo extra",
       ],
